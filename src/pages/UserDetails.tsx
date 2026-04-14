@@ -1,7 +1,7 @@
 import { useParams, useNavigate } from "react-router-dom";
 import { useEffect, useState } from "react";
 import { fetchUsers } from "@/services/usersApi";
-import type { User } from "@/types/User";
+import type { User } from "@/types/UserCard";
 
 const UserDetails = () => {
   const { id } = useParams();
